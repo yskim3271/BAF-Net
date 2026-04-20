@@ -379,10 +379,10 @@ class DC_CRN(nn.Module):
         return out
     
 
-class Attention_DC_CRN_EarlyFusion(nn.Module):
+class Attention_DC_CRN_LateFusion(nn.Module):
     """
-    Early Fusion Model based on Fig 2b.
-    Attention -> DC-CRN
+    Late Fusion Model based on Fig 2b.
+    DC-CRN -> Attention
     """
     def __init__(self,
                  window_size=512,
@@ -399,7 +399,7 @@ class Attention_DC_CRN_EarlyFusion(nn.Module):
                  lstm_bidirectional=True,
                  lstm_rearrange=False,
     ):
-        super(Attention_DC_CRN_EarlyFusion, self).__init__()
+        super(Attention_DC_CRN_LateFusion, self).__init__()
         self.window_size = window_size
         self.hop_size = hop_size
         self.fft_length = fft_length
@@ -499,9 +499,9 @@ class Attention_DC_CRN_EarlyFusion(nn.Module):
         return out
 
 
-class Attention_DC_CRN_LateFusion(nn.Module):
+class Attention_DC_CRN_EarlyFusion(nn.Module):
     """
-    Late Fusion Model based on Fig 2b.
+    Early Fusion Model based on Fig 2b.
     Attention -> DC-CRN
     """
     def __init__(self,
@@ -519,7 +519,7 @@ class Attention_DC_CRN_LateFusion(nn.Module):
                  lstm_bidirectional=True,
                  lstm_rearrange=False,
     ):
-        super(Attention_DC_CRN_LateFusion, self).__init__()
+        super(Attention_DC_CRN_EarlyFusion, self).__init__()
         self.window_size = window_size
         self.hop_size = hop_size
         self.fft_length = fft_length
