@@ -39,6 +39,18 @@ dset:
   rir_dir: PATH_TO_RIR_DIR
 ```
 
+**Note on DNS-Challenge Dataset:** You only need the noise and RIR clips from the DNS-Challenge dataset for data augmentation. The clean speech archives (e.g., `Track1_Headset`) provided in the DNS dataset are **not required** and can be completely ignored, as the TAPS dataset provides the primary clean speech and throat-microphone paired data.
+
+**Directory Structure & Configuration:** The exact names of the root folders containing your noise and RIR files do not matter. The dataloader uses predefined text files (e.g., `dataset/noise_train.txt`) to locate specific audio files. You simply need to gather all noise clips into one directory and all RIR clips into another.
+
+Once your directories are ready, specify their absolute or relative paths in your configuration file (e.g., `conf/config.yaml` or when running `resample.py`):
+
+```yaml
+dset:
+  noise_dir: /your/custom/path/to/noise
+  rir_dir: /your/custom/path/to/rir
+```
+
 ## Requirements
 `pip install -r requirements.txt`
 
