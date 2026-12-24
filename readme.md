@@ -1,6 +1,6 @@
 # BAF-Net: Modality-Specific Speech Enhancement and Noise-Adaptive Fusion for Acoustic and Body-Conduction Microphone Framework
 
-This is an official PyTorch implementataion of paper "Modality-Specific Speech Enhancement and Noise-Adaptive Fusion for Acoustic and Body-Conduction Microphone Framework", which has been accepted to [INTERSPEECH 2025](https://www.isca-archive.org/interspeech_2025/kim25s_interspeech.html#). 
+This is an official PyTorch implementataion of paper "Modality-Specific Speech Enhancement and Noise-Adaptive Fusion for Acoustic and Body-Conduction Microphone Framework", which has been accepted to [INTERSPEECH 2025](https://www.isca-archive.org/interspeech_2025/kim25s_interspeech.html). The paper is also available on [arXiv](https://arxiv.org/abs/2508.17336).
 
 ## Dataset preparation
 The BAF-Net is trained and evaluated with Throat-Acoustic Parining Speech (TAPS) Dataset. The dataset can be accessed at [Huggingface](https://huggingface.co/datasets/yskim3271/Throat_and_Acoustic_Pairing_Speech_Dataset).
